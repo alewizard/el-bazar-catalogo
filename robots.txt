@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://alewizard.github.io/el-bazar-catalogo/sitemap.xml
